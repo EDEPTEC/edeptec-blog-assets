@@ -1,4 +1,5 @@
- const resistorRoot = document.getElementById('edeptec-resistor-calculator');
+ !function(){"use strict";
+        const resistorRoot = document.getElementById('edeptec-resistor-calculator');
         if (!resistorRoot || resistorRoot.dataset.initialized === 'true') return;
         resistorRoot.dataset.initialized = 'true';
 
@@ -113,3 +114,4 @@
         
         renderControls();
         update();
+    }();
